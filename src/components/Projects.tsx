@@ -11,27 +11,28 @@ const projects = [
     live: "#"
   },
   {
-    title: "AI Chat Bot",
-    description: "An intelligent chatbot built using the MERN stack, capable of real-time interactions.",
+    title: "Image Steganography",
+    description: "A secure image steganography application built using the MERN stack.",
     image: "/proj3.png",
-    tags: ["MERN", "AI API", "WebSockets"],
-    github: "#",
-    live: "#"
+    tags: ["MERN", "Cryptography", "Image Processing"],
+    github: "https://github.com/shakeel55sh5/Information-Security-Project",
+    live: "https://information-security-project-shakeel.vercel.app/",
+    isGroup: true
   },
   {
-    title: "Location Tracing",
-    description: "A MERN stack project focused on tracking and visualizing geographic data in real-time.",
+    title: "Gesture-Controlled Real-Time Camera Filters",
+    description: "An interactive web-based computer vision portal built with Python, Flask, and OpenCV that lets users seamlessly switch video filters, apply dynamic visual effects, and activate real-time \"invisibility\" (background replacement) using intuitive hand gestures.",
     image: "/proj2.png",
-    tags: ["React", "Leaflet", "Node.js", "MongoDB"],
-    github: "#",
-    live: "#"
+    tags: ["React", "Python", "Flask", "OpenCV", "Computer Vision"],
+    github: "https://github.com/shakeel55sh5/invisibility-portal",
+    live: "https://invisibility-portal-phi.vercel.app/"
   },
   {
     title: "Group Portfolio",
     description: "A collaborative group project showcasing our collective skills and diverse individual portfolios.",
     image: "/proj4.png",
     tags: ["React", "Collaboration", "Portfolio", "Tailwind"],
-    github: "#",
+    github: "https://github.com/shakeel55sh5/DevEntire-Portfolio",
     live: "https://dev-entire-portfolio.vercel.app/",
     isGroup: true
   }

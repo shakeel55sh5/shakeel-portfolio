@@ -14,6 +14,12 @@ const certificates = [
     issuer: "CISCO Networking Academy",
     file: "/Networking_Basics_certificate_shakeel345sh5-gmail-com_0b3d650b-6f67-42cf-b349-8f42959c7deb.pdf",
     image: "/certificet.png"
+  },
+  {
+    title: "Google Cybersecurity Professional Certificate",
+    issuer: "Google via Coursera",
+    file: "/Coursera PYT3BZVPXG83.pdf",
+    image: "/certificet.png"
   }
 ];
 

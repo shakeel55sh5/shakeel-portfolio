@@ -29,7 +29,7 @@ const About = () => {
               I am a Passionate Software Engineering Student
             </h3>
             <p className="text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
-              Currently in my 4th semester at **Abbottabad University**, I have been 
+              Currently in my 5th semester at **Abbottabad University**, I have been 
               immersing myself in the world of software development and cybersecurity. 
               My journey started with a fascination for how things work under the hood, 
               which led me to master the MERN stack and explore the complexities of ethical hacking.
@@ -70,7 +70,7 @@ const About = () => {
             <div className="space-y-4">
               <div className="h-48 rounded-2xl bg-primary-100 dark:bg-primary-900/20 flex items-center justify-center p-6 text-center">
                 <div>
-                  <h5 className="text-4xl font-bold text-primary-600">4th</h5>
+                  <h5 className="text-4xl font-bold text-primary-600">5th</h5>
                   <p className="text-slate-600 dark:text-slate-400">Semester</p>
                 </div>
               </div>

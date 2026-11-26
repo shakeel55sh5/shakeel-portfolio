@@ -36,7 +36,7 @@ const Hero = () => {
               <Cursor cursorColor="#0ea5e9" />
             </div>
             <p className="mt-6 text-slate-600 dark:text-slate-400 max-w-lg mx-auto md:mx-0 leading-relaxed">
-              I am a 4th-semester Software Engineering student at Abbottabad University, 
+              I am a 5th-semester Software Engineering student at Abbottabad University, 
               passionate about building robust web applications and securing digital landscapes.
             </p>
             
